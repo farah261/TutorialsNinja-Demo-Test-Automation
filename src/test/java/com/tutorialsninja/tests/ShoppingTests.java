@@ -8,8 +8,8 @@ import org.testng.annotations.Test;
 import com.tutorialsninja.pages.ShoppingPage;
 
 public class ShoppingTests extends BaseTest {
-	private static final String VALID_EMAIL = "farahsheran2@gmail.com";
-	private static final String VALID_PASSWORD = "farah123";
+	private static final String VALID_EMAIL = "farahshe@gmail.com";
+	private static final String VALID_PASSWORD = "fara";
 	private static final String PRODUCT = "iPhone";
 	private static final String SORT_OPTION = "Price (High > Low)";
 	private static final String LARGE_QUANTITY = "9999999999";
